@@ -2,20 +2,10 @@
   "group": "208-бак-3к денне 26-27",
   "subgroup": "1б",
   "source": "https://osau.edu.ua/pro-universytet/pratsivnykam/rozklad-zanyat/",
-  "fetchedAt": "2026-12-01T05:18:56Z",
-  "rangeFrom": "2026-12-01",
-  "rangeTo": "2026-12-14",
+  "fetchedAt": "2026-12-02T00:42:58Z",
+  "rangeFrom": "2026-12-02",
+  "rangeTo": "2026-12-15",
   "classes": [
-    {
-      "date": "2026-12-01",
-      "start": "09:45",
-      "end": "11:05",
-      "discipline": "Технологія машинобудування",
-      "type": "Лекції",
-      "room": "онлайн, 1",
-      "teacher": "Житков С. С.",
-      "audience": "group"
-    },
     {
       "date": "2026-12-02",
       "start": "09:45",
@@ -142,6 +132,16 @@
       "end": "09:35",
       "discipline": "Теплотехніка та гідравлика",
       "type": "Консультація",
+      "room": "онлайн, 1",
+      "teacher": "Уминський С. М.",
+      "audience": "group"
+    },
+    {
+      "date": "2026-12-15",
+      "start": "08:15",
+      "end": "09:35",
+      "discipline": "Теплотехніка та гідравлика",
+      "type": "Іспит",
       "room": "онлайн, 1",
       "teacher": "Уминський С. М.",
       "audience": "group"
