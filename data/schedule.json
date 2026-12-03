@@ -2,40 +2,10 @@
   "group": "208-бак-3к денне 26-27",
   "subgroup": "1б",
   "source": "https://osau.edu.ua/pro-universytet/pratsivnykam/rozklad-zanyat/",
-  "fetchedAt": "2026-12-02T00:42:58Z",
-  "rangeFrom": "2026-12-02",
-  "rangeTo": "2026-12-15",
+  "fetchedAt": "2026-12-03T01:18:30Z",
+  "rangeFrom": "2026-12-03",
+  "rangeTo": "2026-12-16",
   "classes": [
-    {
-      "date": "2026-12-02",
-      "start": "09:45",
-      "end": "11:05",
-      "discipline": "Теплотехніка та гідравлика",
-      "type": "Практичні",
-      "room": "онлайн, 1",
-      "teacher": "Макарчук В. І.",
-      "audience": "group"
-    },
-    {
-      "date": "2026-12-02",
-      "start": "12:50",
-      "end": "14:10",
-      "discipline": "Кураторська година",
-      "type": "Лекції",
-      "room": "",
-      "teacher": "",
-      "audience": "group"
-    },
-    {
-      "date": "2026-12-02",
-      "start": "14:20",
-      "end": "15:40",
-      "discipline": "Соціальна робота в громаді",
-      "type": "Семінарські",
-      "room": "онлайн, 1",
-      "teacher": "Варивода Ю. Ю.",
-      "audience": "group"
-    },
     {
       "date": "2026-12-03",
       "start": "09:45",
