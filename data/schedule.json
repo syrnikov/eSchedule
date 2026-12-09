@@ -2,20 +2,10 @@
   "group": "208-бак-3к денне 26-27",
   "subgroup": "1б",
   "source": "https://osau.edu.ua/pro-universytet/pratsivnykam/rozklad-zanyat/",
-  "fetchedAt": "2026-12-08T05:54:08Z",
-  "rangeFrom": "2026-12-08",
-  "rangeTo": "2026-12-21",
+  "fetchedAt": "2026-12-09T03:02:20Z",
+  "rangeFrom": "2026-12-09",
+  "rangeTo": "2026-12-22",
   "classes": [
-    {
-      "date": "2026-12-08",
-      "start": "08:15",
-      "end": "09:35",
-      "discipline": "Іноземна мова",
-      "type": "Іспит",
-      "room": "онлайн, 1",
-      "teacher": "Насакіна С. В.",
-      "audience": "group"
-    },
     {
       "date": "2026-12-11",
       "start": "08:15",
