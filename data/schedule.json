@@ -2,20 +2,10 @@
   "group": "208-бак-3к денне 26-27",
   "subgroup": "1б",
   "source": "https://osau.edu.ua/pro-universytet/pratsivnykam/rozklad-zanyat/",
-  "fetchedAt": "2026-12-12T12:58:24Z",
-  "rangeFrom": "2026-12-12",
-  "rangeTo": "2026-12-25",
+  "fetchedAt": "2026-12-13T05:45:30Z",
+  "rangeFrom": "2026-12-13",
+  "rangeTo": "2026-12-26",
   "classes": [
-    {
-      "date": "2026-12-12",
-      "start": "08:15",
-      "end": "09:35",
-      "discipline": "Трактори і автомобілі",
-      "type": "Іспит",
-      "room": "онлайн, 1",
-      "teacher": "Дядюра К. О.",
-      "audience": "group"
-    },
     {
       "date": "2026-12-14",
       "start": "08:15",
